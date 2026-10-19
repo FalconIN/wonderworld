@@ -11,5 +11,8 @@
   },
   "devDependencies": {
     "tailwindcss": "^3.4.19"
+  },
+  "optionalDependencies": {
+    "wonderworld-site": "github:FalconIN/wonderworld#5ba1776a066ccc68d974e4aa6bd16e0ff6c7c162"
   }
 }
